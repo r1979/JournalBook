@@ -46,6 +46,8 @@ The UI crate builds on nightly (pinned by `rust-toolchain.toml`). The Tauri shel
 
 ## Run
 
+Run `npm install` once first: every build runs the Tailwind CLI from `node_modules`.
+
 ```bash
 # Web (http://localhost:1420)
 trunk serve

@@ -3,7 +3,10 @@ target = "index.html"
 dist = "dist"
 
 [watch]
-ignore = ["src-tauri", "style/output.css", "node_modules"]
+# Watch explicit, committed paths only. Trunk refuses to start when a
+# `watch.ignore` path is missing, and style/output.css and node_modules
+# don't exist on a fresh checkout.
+watch = ["index.html", "app", "public", "style/tailwind.css", "Cargo.toml"]
 
 [serve]
 port = 1420
